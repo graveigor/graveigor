@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0c10,100:1238ff&height=210&section=header&text=Igor%20Grave%20Teixeira&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%26%20Backend%20Developer%20%C2%B7%20AI%20Engineering%20student&descAlignY=58&descColor=e4e9ff" width="100%" alt="Igor Grave Teixeira" />
+  <img src="./assets/header.svg" width="100%" alt="Igor Grave Teixeira · Fullstack &amp; Backend Developer · AI Engineering student" />
 
   <p>
     <a href="https://igor-grave-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1238ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -140,5 +140,5 @@ Open to **internships, junior roles and freelance** work in fullstack, backend o
   <a href="https://www.linkedin.com/in/igorgrave/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:igorgraveteixeira@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-1238ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1238ff,100:0b0c10&height=110&section=footer" width="100%" alt="" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </div>
