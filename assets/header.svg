@@ -11,5 +11,5 @@
   <path d="M0 0H1200V200C1050 245 900 170 720 200C540 230 380 255 220 225C130 208 60 210 0 225Z" fill="url(#bg)"/>
   <path d="M0 0H1200V200C1050 245 900 170 720 200C540 230 380 255 220 225C130 208 60 210 0 225Z" fill="url(#grid)"/>
   <text x="600" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Igor Grave Teixeira</text>
-  <text x="600" y="162" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#e4e9ff">Fullstack &amp; Backend Developer · AI Engineering student</text>
+  <text x="600" y="162" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#e4e9ff">Fullstack &amp; Backend Developer · Software Engineering @ FIAP</text>
 </svg>

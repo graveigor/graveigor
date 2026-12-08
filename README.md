@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Igor Grave Teixeira · Fullstack &amp; Backend Developer · AI Engineering student" />
+  <img src="./assets/header.svg" width="100%" alt="Igor Grave Teixeira · Fullstack &amp; Backend Developer · Software Engineering @ FIAP" />
 
   <p>
     <a href="https://igor-grave-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1238ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -20,7 +20,7 @@
 
 Software Engineering student at **FIAP** (2025 – 2029) and **Automation Intern at Chili**, where I build and maintain workflows in n8n backed by Supabase.
 
-I build complete products, from the data model to the deploy: client websites that are **live and in use**, fullstack apps and internal systems. I like to understand the problem before writing code: model the data well, keep responsibilities separate and test what matters. I'm also studying **AI Engineering**: LLMs, agents, function calling and machine learning.
+I build complete products, from the data model to the deploy: client websites that are **live and in use**, fullstack apps and internal systems. I like to understand the problem before writing code: model the data well, keep responsibilities separate and test what matters.
 
 Open to **internships, junior roles and freelance** work in fullstack, backend or AI.
 
@@ -119,7 +119,6 @@ Open to **internships, junior roles and freelance** work in fullstack, backend o
 ### 🌱 Right now
 
 - Automating processes with n8n and Supabase at Chili
-- Studying AI Engineering: agents, function calling, LLMOps
 - Evolving Family Finance and Gestão Farma
 
 ---
